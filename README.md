@@ -1,6 +1,6 @@
 # Kotlin Student Records
 
-A Kotlin console application that manages student records using core collection types and functional programming.
+A Kotlin console application that manages student records using core collection types and functional programming. Built in the Banque Misr x Sprints Rowad 2025 Kotlin track.
 
 ##  Features
 
@@ -12,6 +12,8 @@ A Kotlin console application that manages student records using core collection 
 -  Final report generator function with clean output
 
 ##  Sample Output
+
+```text
 Student Names: [Mohamed, Laila, Nour, Karim, Malak]
 Student Scores: {Mohamed=85, Laila=72, Nour=95, Karim=55, Malak=88}
 Graduated Students: [Omar]
@@ -43,3 +45,15 @@ Mohamed: 85
 Laila: 72
 Nour: 95
 Malak: 88
+```
+
+## Run it
+
+Open the folder in IntelliJ IDEA and run `src/Main.kt`, or use the Kotlin compiler from the command line:
+
+```bash
+kotlinc src/Main.kt -include-runtime -d student-records.jar
+java -jar student-records.jar
+```
+
+Screenshots of the console output are in the [screenshots](screenshots) folder.
